@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 from dataclasses import dataclass, field
 import os
 
-config_dir = Path(__file__)  # .parent.parent.parent
+config_dir = Path(__file__).parent
 dotenv_path = config_dir / ".env"
 
 load_dotenv()
