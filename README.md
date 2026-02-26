@@ -1,3 +1,6 @@
+https://github.com/Yakvenalex/FastApiLern/blob/start/app/users/schemas.py
+
+
 # FastAPITutorialAmvera
 https://habr.com/ru/companies/amvera/articles/826196/
 
